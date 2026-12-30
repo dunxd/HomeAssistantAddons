@@ -3,7 +3,7 @@
   "image": "ghcr.io/home-assistant/devcontainer:6-apps",
   "overrideCommand": false,
   "remoteUser": "vscode",
-  "appPort": ["7123:8123", "7357:4357", "8000:8000"],
+  "appPort": ["7357:4357", "8000:8000"],
   "postStartCommand": "bash devcontainer_bootstrap",
   "postCreateCommand": "sudo apt-get update && sudo apt-get install -y php-cli php-sqlite3",
   "runArgs": ["-e", "GIT_EDITOR=code --wait", "--privileged"],
