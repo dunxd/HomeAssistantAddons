@@ -1,5 +1,10 @@
 # HA COPS Changelog
 
+## [3.1.5] - 2026-12-29
+
+- Update [Korrosync to version 0.4.6](https://github.com/szaffarano/korrosync/releases/tag/v0.4.6)
+- Update [kebubify to version 5.1.0](https://github.com/pgaskin/kepubify/releases/tag/v5.0.0)
+
 ## [3.1.4] - 2026-11-09
 
 - Update [Kepubify to version 5.0](https://github.com/pgaskin/kepubify/releases/tag/v5.0.0)
